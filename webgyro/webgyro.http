@@ -1,0 +1,6 @@
+@webgyro_HostAddress = http://localhost:5179
+
+GET {{webgyro_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
